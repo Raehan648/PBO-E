@@ -1,8 +1,11 @@
 <?php
 
+namespace App\math;
+
 class luaslingkaran {
     public const phi = 3.14;
-    public int $jari;
+    private int  $jari;
+
 
     public function __construct($isijari = 1) {
         $this->jari = $isijari;
@@ -21,6 +24,8 @@ class luaslingkaran {
 }
 
 
-$lingkaran = new luaslingkaran(16);
-$lingkaran ->tampil ('roda');
-luaslingkaran::testing();
+// $lingkaran = new luaslingkaran(16);
+// // &lingkaran ->jari = 10;
+// $lingkaran ->tampil ('roda');
+
+// luaslingkaran::testing();
